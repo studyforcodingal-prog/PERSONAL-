@@ -1,0 +1,292 @@
+```css
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #faf6f0;
+    color: #71816d;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #faf6f0;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav h3 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #71816d;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #c49a91;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 580px;
+
+    background:
+    linear-gradient(#273b3066, #273b3066),
+    url("https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=1600")
+    center/cover;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    font-weight: normal;
+    margin: 10px;
+}
+
+.date {
+    letter-spacing: 5px;
+}
+
+.subtitle {
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+/* BUTTON */
+
+.button {
+    background-color: #dce5d6;
+    color: #647762;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #fffdf8;
+    transform: scale(1.05);
+}
+
+/* FAIRY LIGHTS */
+
+.lights {
+    background-color: #e9eee5;
+    padding: 20px;
+    font-size: 25px;
+    letter-spacing: 12px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 65px 20px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: normal;
+}
+
+section p {
+    line-height: 1.9;
+}
+
+/* CHRISTMAS CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: #fffdf9;
+    width: 260px;
+    padding: 15px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #879783;
+}
+
+/* QUOTE */
+
+.quote {
+    background-color: #e8eee4;
+}
+
+.quote p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 23px;
+}
+
+/* LETTER */
+
+.letter {
+    background-color: #faf6f0;
+}
+
+.letter-box {
+    background-color: #fffdf9;
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 20px;
+    line-height: 2;
+}
+
+.letter-box h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 230px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+}
+
+/* SNOW ANIMATION */
+
+.snow {
+    position: fixed;
+    top: -30px;
+    left: 10%;
+    color: white;
+    font-size: 20px;
+    pointer-events: none;
+    animation: snowfall 8s linear infinite;
+    z-index: 5;
+}
+
+.snow2 {
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.snow3 {
+    left: 50%;
+    animation-delay: 4s;
+}
+
+.snow4 {
+    left: 70%;
+    animation-delay: 1s;
+}
+
+.snow5 {
+    left: 85%;
+    animation-delay: 3s;
+}
+
+.snow6 {
+    left: 95%;
+    animation-delay: 5s;
+}
+
+@keyframes snowfall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #758873;
+    color: white;
+    padding: 35px;
+}
+
+footer h2 {
+    font-size: 35px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 6px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+}
+```
