@@ -1,0 +1,160 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #080D20;
+    color: #F1EEFF;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #080D20;
+}
+
+nav h2 {
+    letter-spacing: 4px;
+    font-size: 19px;
+}
+
+nav a {
+    color: #C7C9E9;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 17px;
+}
+
+.hero {
+    min-height: 90vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background:
+    radial-gradient(ellipse at 50% 45%,
+    #34365F 0%, #171B3D 35%,
+    #080D20 80%);
+}
+
+.stars {
+    color: #D9D5FF;
+    font-size: 25px;
+    animation: sparkle 3s infinite alternate;
+}
+
+.small {
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: #AEB7E9;
+}
+
+h1 {
+    font-size: clamp(65px, 10vw, 115px);
+    line-height: 0.9;
+    font-weight: 400;
+    margin: 20px;
+    text-shadow: 0 0 35px #9BA8FF;
+}
+
+.description {
+    font-size: 20px;
+    max-width: 450px;
+    color: #C4C6DF;
+    line-height: 1.7;
+}
+
+.explore {
+    margin-top: 30px;
+    padding: 13px 28px;
+    border: 1px solid #A8B1E8;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.4s;
+}
+
+.explore:hover {
+    background: #A8B1E8;
+    color: #080D20;
+    box-shadow: 0 0 25px #A8B1E8;
+}
+
+.about, .universe {
+    text-align: center;
+    padding: 100px 10%;
+}
+
+.about h2, .universe h2 {
+    font-size: 45px;
+    font-weight: 400;
+}
+
+.about > p:last-child {
+    max-width: 550px;
+    margin: auto;
+    color: #BFC4E0;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.card {
+    width: 230px;
+    padding: 30px;
+    border: 1px solid #343B64;
+    background: #111831;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #333C70;
+}
+
+.card h3 {
+    font-size: 27px;
+    color: #C8C9FF;
+}
+
+.card p {
+    color: #BFC4E0;
+    font-size: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #AEB7D9;
+}
+
+@keyframes sparkle {
+    from {
+        opacity: 0.4;
+        text-shadow: 0 0 5px white;
+    }
+
+    to {
+        opacity: 1;
+        text-shadow: 0 0 25px #C7C5FF;
+    }
+}
